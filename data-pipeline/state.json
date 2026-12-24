@@ -1,12 +1,12 @@
 {
-  "pendingDate": "2026-12-23",
+  "pendingDate": "2026-12-24",
   "base": {
-    "exchange": 1338.88,
-    "kospi": 5223.44
+    "exchange": 1338.7,
+    "kospi": 5246.43
   },
   "lastValues": {
-    "exchange": 1338.88,
-    "kospi": 5223.44,
+    "exchange": 1338.7,
+    "kospi": 5246.43,
     "weather": 0
   }
 }
